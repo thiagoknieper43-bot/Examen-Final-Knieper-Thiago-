@@ -1,7 +1,7 @@
 # Presentación en Gamma
 
 - **Enlace público de Gamma:**
-
+https://gamma.app/docs/Ecolodge-Arroyo-Verde-329w1iy5jup7sqb
 ## Estructura obligatoria (5 láminas)
 1. Portada (módulo, nombre, tecnicatura)
 2. Contexto del caso y pregunta del módulo
